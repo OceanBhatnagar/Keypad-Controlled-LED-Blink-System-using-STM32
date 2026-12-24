@@ -1,0 +1,24 @@
+# STM32CubeIDE & C build artifacts
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.srec
+
+# Eclipse / STM32CubeIDE workspace metadata
+.metadata/
+.settings/
+*.launch
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~

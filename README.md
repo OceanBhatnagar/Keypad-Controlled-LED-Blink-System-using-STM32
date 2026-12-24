@@ -49,37 +49,10 @@ Active-low row scanning detects button presses on the matrix keypad and triggers
 
 The firmware initializes `GPIOA` and `GPIOB` clocks, configures keypad row and LED pins as push-pull outputs, enables internal pull-ups on the keypad column inputs, and continuously scans rows by pulling target rows `LOW` and polling `GPIOA_IDR`.
 
-```mermaid
-flowchart TB
-    Start(["Reset / main()"]) --> Clock["Enable GPIOA & GPIOB Clocks (RCC 0x40023830 bits 0..1)"]
-    Clock --> Mode["Clear & Set MODER: 4 Rows + 5 LEDs Output, 4 Cols Input"]
-    Mode --> Pullup["Enable Internal Pull-Ups on Cols (PA0, PA1, PA4, PB0)"]
-    Pullup --> RowsHigh["Drive All Keypad Rows HIGH (PB10, PB9, PB5, PB6)"]
+<p align="center">
+  <img src="docs/images/architecture_roadmap.png" alt="System Architecture & Engineering Stack" width="100%" />
+</p>
 
-    RowsHigh --> ScanR1["Pull Row 1 LOW (PB10 = 0)"]
-    ScanR1 --> CheckR1{"Column LOW on PA0 / PA1 / PA4?"}
-    CheckR1 -- "PA0 = 0" --> L1["delay() -> Blink 1 LED (PA9)"]
-    CheckR1 -- "PA1 = 0" --> L2["delay() -> Blink 2 LEDs (PA9, PA5)"]
-    CheckR1 -- "PA4 = 0" --> L3["delay() -> Blink 3 LEDs (PA9, PA5, PA10)"]
-    CheckR1 -- "None" --> ScanR2["Pull Row 2 LOW (PB9 = 0)"]
-
-    L1 --> ScanR2
-    L2 --> ScanR2
-    L3 --> ScanR2
-
-    ScanR2 --> CheckR2{"Column LOW on PA0 / PA1?"}
-    CheckR2 -- "PA0 = 0" --> L4["delay() -> Blink 4 LEDs (PA9, PA5, PA10, PA7)"]
-    CheckR2 -- "PA1 = 0" --> L5["delay() -> Blink 5 LEDs (PA9, PA5, PA10, PA7, PA6)"]
-    CheckR2 -- "None" --> ScanOff["Pull Row PB6 LOW (PB6 = 0)"]
-
-    L4 --> ScanOff
-    L5 --> ScanOff
-
-    ScanOff --> CheckOff{"PA0 = 0?"}
-    CheckOff -- "Yes" --> AllOff["delay() -> Clear All 5 LEDs"]
-    CheckOff -- "No" --> RowsHigh
-    AllOff --> RowsHigh
-```
 
 ---
 

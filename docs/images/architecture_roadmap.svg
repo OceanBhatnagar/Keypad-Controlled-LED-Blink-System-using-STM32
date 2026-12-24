@@ -1,0 +1,501 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1920" viewBox="0 0 1480 1920">
+<defs>
+  <pattern id="hatch" width="16" height="16" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+    <line x1="0" y1="0" x2="0" y2="16" stroke="#BCE0EC" stroke-width="5" stroke-opacity="0.45"/>
+  </pattern>
+  <clipPath id="midBandClip">
+    <rect x="44" y="698" width="1392" height="712" rx="18"/>
+  </clipPath>
+  <linearGradient id="softBg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#FAFBFD"/>
+  </linearGradient>
+</defs>
+
+<rect width="1480" height="1920" fill="url(#softBg)"/>
+<text x="46" y="66" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="39.0" font-weight="800" fill="#0F172A" letter-spacing="-0.4">Keypad-Controlled LED Blink System</text>
+<text x="1434" y="62" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18.0" font-weight="600" fill="#475569">System Architecture &amp; Engineering Stack</text>
+
+<rect x="46" y="90" width="30" height="17" rx="4" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="84" y="103.5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1E293B">Implemented / Core</text>
+<rect x="218" y="90" width="30" height="17" rx="4" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="256" y="103.5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1E293B">Supporting / Configured</text>
+<rect x="428" y="90" width="30" height="17" rx="4" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="466" y="103.5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1E293B">Planned / Roadmap</text>
+<circle cx="617" cy="98.5" r="8.5" fill="none" stroke="#64748B" stroke-width="1.4"/>
+<text x="617" y="103" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#475569">i</text>
+<text x="633" y="103.5" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" fill="#475569">Every implemented item maps directly to verified source files, configs &amp; schematics in this repo</text>
+<rect x="44" y="130" width="1392" height="552" rx="18" fill="#EFF6F9" stroke="#0891A5" stroke-width="3.2"/>
+<text x="72" y="406" text-anchor="middle" transform="rotate(-90 72 406)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="4" fill="#0B7285">SOFTWARE</text>
+<text x="108.0" y="174.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">Languages &amp; Core</text>
+<rect x="108.0" y="191.8" width="112.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="108.0" y="190.0" width="112.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="164.0" y="210.4" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.0" font-weight="600" fill="#1F2937">Bare-Metal C</text>
+<rect x="228.0" y="191.8" width="112.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="228.0" y="190.0" width="112.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="284.0" y="210.4" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.0" font-weight="600" fill="#1F2937">&lt;stdint.h&gt;</text>
+<rect x="108.0" y="237.8" width="112.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="108.0" y="236.0" width="112.0" height="36.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="164.0" y="256.2" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#1F2937">No HAL / CMSIS</text>
+<rect x="228.0" y="237.8" width="112.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="228.0" y="236.0" width="112.0" height="36.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="284.0" y="256.4" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.0" font-weight="500" fill="#334155">SysTick / TIM</text>
+<rect x="108" y="290" width="232" height="106" rx="10" fill="rgba(255,255,255,0.72)" stroke="#94A3B8" stroke-width="1.2"/>
+<text x="224" y="316" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0B7285">TARGET PLATFORM</text>
+<text x="224" y="338" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">STM32 Nucleo-F410RB</text>
+<text x="224" y="358" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#475569">MCU: STM32F410RB</text>
+<text x="224" y="378" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#475569">Direct Register MMIO</text>
+<text x="370.0" y="174.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">Firmware Patterns</text>
+<rect x="370.0" y="191.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="370.0" y="190.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="490.0" y="205.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Direct Register</text>
+<text x="490.0" y="220.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Pointers</text>
+<rect x="370.0" y="242.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="370.0" y="241.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="490.0" y="256.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Active-Low Matrix</text>
+<text x="490.0" y="271.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Row Scanning</text>
+<rect x="370.0" y="293.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="370.0" y="292.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="490.0" y="307.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Cumulative 1-5 LED</text>
+<text x="490.0" y="322.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Blink Control</text>
+<rect x="370.0" y="344.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="370.0" y="343.0" width="240.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="490.0" y="358.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Software Busy-Wait</text>
+<text x="490.0" y="373.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Debounce &amp; Hold</text>
+<rect x="370.0" y="395.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="370.0" y="394.0" width="240.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="490.0" y="409.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Row Isolation &amp;</text>
+<text x="490.0" y="424.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">16-Key Decoding</text>
+<text x="640.0" y="174.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">Build &amp; Debug</text>
+<rect x="640.0" y="191.8" width="240.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="640.0" y="190.0" width="240.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="760.0" y="210.4" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.0" font-weight="600" fill="#1F2937">STM32CubeIDE</text>
+<rect x="640.0" y="236.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="640.0" y="235.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="760.0" y="250.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">On-Board ST-LINK</text>
+<text x="760.0" y="265.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">USB Flashing</text>
+<rect x="640.0" y="287.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="640.0" y="286.0" width="240.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="760.0" y="301.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">STM32CubeIDE</text>
+<text x="760.0" y="316.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Debug / Run</text>
+<rect x="640.0" y="338.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="640.0" y="337.0" width="240.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="760.0" y="352.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Empty / Standard C</text>
+<text x="760.0" y="367.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Project Template</text>
+<rect x="640.0" y="389.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="640.0" y="388.0" width="240.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="760.0" y="403.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Non-Blocking</text>
+<text x="760.0" y="418.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Timer Refactor</text>
+<text x="910.0" y="174.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">LED Output &amp; Actions</text>
+<rect x="910.0" y="191.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="910.0" y="190.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1030.0" y="205.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Key R1xC1:</text>
+<text x="1030.0" y="220.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Blink 1 LED (PA9)</text>
+<rect x="910.0" y="242.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="910.0" y="241.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1030.0" y="256.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Key R1xC2:</text>
+<text x="1030.0" y="271.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Blink 2 LEDs</text>
+<rect x="910.0" y="293.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="910.0" y="292.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1030.0" y="307.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Key R1xC3:</text>
+<text x="1030.0" y="322.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Blink 3 LEDs</text>
+<rect x="910.0" y="344.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="910.0" y="343.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1030.0" y="358.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Keys R2xC1 / C2:</text>
+<text x="1030.0" y="373.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Blink 4 or 5 LEDs</text>
+<rect x="910.0" y="395.8" width="240.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="910.0" y="394.0" width="240.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1030.0" y="409.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Key R4xC1 (PB6):</text>
+<text x="1030.0" y="424.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">All 5 LEDs OFF</text>
+<text x="1182.0" y="174.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569" style="letter-spacing:0.8px;">FUTURE SOFTWARE</text>
+<rect x="1182.0" y="191.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1182.0" y="190.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="1294.0" y="205.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Isolate PB10 / PB9</text>
+<text x="1294.0" y="220.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Before Next Row</text>
+<rect x="1182.0" y="243.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1182.0" y="242.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="1294.0" y="257.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Poll PB0 Column</text>
+<text x="1294.0" y="272.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">(GPIOB_IDR)</text>
+<rect x="1182.0" y="295.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1182.0" y="294.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="1294.0" y="309.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Scan Row 3 (PB5)</text>
+<text x="1294.0" y="324.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">for Remaining Keys</text>
+<rect x="1182.0" y="347.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1182.0" y="346.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="1294.0" y="361.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Full 16-Key Matrix</text>
+<text x="1294.0" y="376.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Decoding</text>
+<rect x="1182.0" y="399.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1182.0" y="398.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="1294.0" y="413.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">SysTick / TIM</text>
+<text x="1294.0" y="428.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Blink Intervals</text>
+<rect x="1182.0" y="451.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1182.0" y="450.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="1294.0" y="465.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Non-Blocking</text>
+<text x="1294.0" y="480.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">State Machine</text>
+<rect x="644" y="424" width="506" height="242" rx="14" fill="rgba(255,255,255,0.68)" stroke="#0891A5" stroke-width="1.8"/>
+<rect x="664.0" y="411.0" width="256.2" height="26" rx="13" fill="#EFF6F9" stroke="#0891A5" stroke-width="2.0"/>
+<text x="792.1" y="428.7" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0891A5">Runtime Execution &amp; Scan Loop</text>
+<rect x="664.0" y="453.8" width="228.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="664.0" y="452.0" width="228.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="778.0" y="465.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">1. Enable GPIOA &amp; B</text>
+<text x="778.0" y="480.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">RCC_AHB1ENR Clocks</text>
+<rect x="902.0" y="453.8" width="228.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="902.0" y="452.0" width="228.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1016.0" y="465.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">2. Set MODER Outputs</text>
+<text x="1016.0" y="480.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">&amp; Pull-Up Inputs</text>
+<rect x="664.0" y="501.8" width="228.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="664.0" y="500.0" width="228.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="778.0" y="513.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">3. Drive All 4 Rows</text>
+<text x="778.0" y="528.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">HIGH via ODR_B</text>
+<rect x="902.0" y="501.8" width="228.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="902.0" y="500.0" width="228.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1016.0" y="513.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">4. Pull R1 (PB10) &amp;</text>
+<text x="1016.0" y="528.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">R2 (PB9) LOW to Scan</text>
+<rect x="664.0" y="549.8" width="228.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="664.0" y="548.0" width="228.0" height="38.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="778.0" y="561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">5. Poll GPIOA_IDR</text>
+<text x="778.0" y="576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">&amp; Delay (300k/600k)</text>
+<rect x="902.0" y="549.8" width="228.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="902.0" y="548.0" width="228.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1016.0" y="561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">6. Pull PB6 LOW to</text>
+<text x="1016.0" y="576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Clear All 5 LEDs</text>
+<rect x="664.0" y="607.8" width="466.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="664.0" y="606.0" width="466.0" height="40.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="897.0" y="628.2" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.4" font-weight="600" fill="#1F2937">Loop: Rows HIGH -&gt; Scan R1/R2/R4 -&gt; Poll IDRA -&gt; Drive ODR_A</text>
+<rect x="44" y="698" width="1392" height="712" rx="18" fill="#FFF8E1"/>
+<rect x="44" y="698" width="1392" height="712" rx="18" fill="url(#hatch)" clip-path="url(#midBandClip)"/>
+<rect x="44" y="698" width="1392" height="712" rx="18" fill="none" stroke="#E0A520" stroke-width="3.2"/>
+<text x="72" y="1054" text-anchor="middle" transform="rotate(-90 72 1054)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="3.5" fill="#B7791F">SOFTWARE ∩ HARDWARE</text>
+<rect x="98" y="424" width="522" height="498" rx="14" fill="rgba(255,255,255,0.22)" stroke="#6B3FA0" stroke-width="2.6"/>
+<rect x="118.0" y="411.0" width="310.8" height="26" rx="13" fill="#EFF6F9" stroke="#6B3FA0" stroke-width="2.0"/>
+<text x="273.4" y="428.7" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#6B3FA0">Bare-Metal Register Mapping (main.c)</text>
+<rect x="116.0" y="453.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="116.0" y="452.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="235.0" y="464.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">RCC_AHB1ENR</text>
+<text x="235.0" y="479.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">0x40023830</text>
+<rect x="364.0" y="453.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="364.0" y="452.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="483.0" y="464.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIOA_MODER</text>
+<text x="483.0" y="479.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">0x40020000</text>
+<rect x="116.0" y="499.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="116.0" y="498.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="235.0" y="510.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIOA_PUPDR</text>
+<text x="235.0" y="525.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">0x4002000C</text>
+<rect x="364.0" y="499.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="364.0" y="498.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="483.0" y="510.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIOA_IDR</text>
+<text x="483.0" y="525.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">0x40020010</text>
+<rect x="116.0" y="545.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="116.0" y="544.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="235.0" y="556.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIOA_ODR</text>
+<text x="235.0" y="571.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">0x40020014</text>
+<rect x="364.0" y="545.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="364.0" y="544.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="483.0" y="556.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIOB_MODER</text>
+<text x="483.0" y="571.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">0x40020400</text>
+<rect x="116.0" y="591.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="116.0" y="590.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="235.0" y="602.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIOB_PUPDR</text>
+<text x="235.0" y="617.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">0x4002040C</text>
+<rect x="364.0" y="591.8" width="238.0" height="36.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="364.0" y="590.0" width="238.0" height="36.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="483.0" y="602.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIOB_ODR</text>
+<text x="483.0" y="617.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">0x40020414</text>
+<rect x="116.0" y="637.8" width="486.0" height="32.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="116.0" y="636.0" width="486.0" height="32.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="359.0" y="654.3" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#1F2937">uint32_t volatile *const Register Pointers (No HAL)</text>
+<text x="122.0" y="758.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#5B21B6">Software Delay &amp; GPIO Functions</text>
+<rect x="118.0" y="771.8" width="234.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="118.0" y="770.0" width="234.0" height="40.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="235.0" y="784.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">delay() Loop</text>
+<text x="235.0" y="799.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">300,000 Iterations</text>
+<rect x="362.0" y="771.8" width="234.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="362.0" y="770.0" width="234.0" height="40.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="479.0" y="784.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Hold Delay Loop</text>
+<text x="479.0" y="799.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">600,000 Iterations</text>
+<rect x="118.0" y="819.8" width="234.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="118.0" y="818.0" width="234.0" height="40.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="235.0" y="832.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">IDRA Bitmask Poll</text>
+<text x="235.0" y="847.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">(1&lt;&lt;0, 1&lt;&lt;1, 1&lt;&lt;4)</text>
+<rect x="362.0" y="819.8" width="234.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="362.0" y="818.0" width="234.0" height="40.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="479.0" y="832.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">ODR_A Cumulative</text>
+<text x="479.0" y="847.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">LED Bit Driving</text>
+<rect x="118.0" y="867.8" width="234.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="118.0" y="866.0" width="234.0" height="40.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="235.0" y="880.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Internal Pull-Ups</text>
+<text x="235.0" y="895.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PUPDR = 01 Config</text>
+<rect x="362.0" y="867.8" width="234.0" height="40.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="362.0" y="866.0" width="234.0" height="40.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="479.0" y="880.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">GPIOB_IDR Poll</text>
+<text x="479.0" y="895.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">(PB0 Reserved)</text>
+<rect x="98" y="724" width="522" height="660" rx="14" fill="none" stroke="#C0392B" stroke-width="2.6"/>
+<rect x="118.0" y="711.0" width="279.6" height="26" rx="13" fill="#FFF8E1" stroke="#C0392B" stroke-width="2.0"/>
+<text x="257.8" y="728.7" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#C0392B">STM32F410RB MCU · Pin Allocation</text>
+<text x="122.0" y="950.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#7F1D1D">GPIOA &amp; GPIOB Pin Functions (Verified)</text>
+<rect x="118.0" y="969.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="118.0" y="968.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="235.0" y="981.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">RCC AHB1 Clock</text>
+<text x="235.0" y="996.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIOA (0), GPIOB (1)</text>
+<rect x="362.0" y="969.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="362.0" y="968.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="479.0" y="981.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PB10: Keypad Row 1</text>
+<text x="479.0" y="996.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Output (Active LOW)</text>
+<rect x="118.0" y="1017.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="118.0" y="1016.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="235.0" y="1029.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PB9: Keypad Row 2</text>
+<text x="235.0" y="1044.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Output (Active LOW)</text>
+<rect x="362.0" y="1017.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="362.0" y="1016.0" width="234.0" height="38.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="479.0" y="1029.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PB5: Keypad Row 3</text>
+<text x="479.0" y="1044.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Init HIGH (Reserved)</text>
+<rect x="118.0" y="1065.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="118.0" y="1064.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="235.0" y="1077.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PB6: Keypad Row 4</text>
+<text x="235.0" y="1092.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Output (All-OFF)</text>
+<rect x="362.0" y="1065.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="362.0" y="1064.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="479.0" y="1077.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA0: Keypad Col 1</text>
+<text x="479.0" y="1092.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Input + Pull-Up</text>
+<rect x="118.0" y="1113.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="118.0" y="1112.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="235.0" y="1125.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA1: Keypad Col 2</text>
+<text x="235.0" y="1140.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Input + Pull-Up</text>
+<rect x="362.0" y="1113.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="362.0" y="1112.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="479.0" y="1125.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA4: Keypad Col 3</text>
+<text x="479.0" y="1140.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Input + Pull-Up</text>
+<rect x="118.0" y="1161.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="118.0" y="1160.0" width="234.0" height="38.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="235.0" y="1173.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">PB0: Keypad Col 4</text>
+<text x="235.0" y="1188.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Input+PU (Reserved)</text>
+<rect x="362.0" y="1161.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="362.0" y="1160.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="479.0" y="1173.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA9: LED 1 Output</text>
+<text x="479.0" y="1188.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Push-Pull (ODR_A)</text>
+<rect x="118.0" y="1209.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="118.0" y="1208.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="235.0" y="1221.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA5: LED 2 Output</text>
+<text x="235.0" y="1236.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Push-Pull (ODR_A)</text>
+<rect x="362.0" y="1209.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="362.0" y="1208.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="479.0" y="1221.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA10: LED 3 Output</text>
+<text x="479.0" y="1236.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Push-Pull (ODR_A)</text>
+<rect x="118.0" y="1257.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="118.0" y="1256.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="235.0" y="1269.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA7: LED 4 Output</text>
+<text x="235.0" y="1284.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Push-Pull (ODR_A)</text>
+<rect x="362.0" y="1257.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="362.0" y="1256.0" width="234.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="479.0" y="1269.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA6: LED 5 Output</text>
+<text x="479.0" y="1284.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Push-Pull (ODR_A)</text>
+<rect x="118.0" y="1305.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="118.0" y="1304.0" width="234.0" height="38.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="235.0" y="1317.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">SysTick / TIM</text>
+<text x="235.0" y="1332.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Future Delay Timer</text>
+<rect x="362.0" y="1305.8" width="234.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="362.0" y="1304.0" width="234.0" height="38.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="479.0" y="1317.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">GPIOB_IDR</text>
+<text x="479.0" y="1332.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Future Col 4 Read</text>
+<rect x="644" y="724" width="510" height="660" rx="14" fill="rgba(255,255,255,0.45)" stroke="#334155" stroke-width="2.6"/>
+<rect x="664.0" y="711.0" width="240.6" height="26" rx="13" fill="#FFF8E1" stroke="#334155" stroke-width="2.0"/>
+<text x="784.3" y="728.7" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#334155">Interfaces &amp; Signal Mapping</text>
+<text x="666.0" y="764.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Keypad Matrix Signals</text>
+<rect x="664.0" y="781.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="664.0" y="780.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="776.0" y="795.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">4x4 Matrix Keypad</text>
+<text x="776.0" y="810.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Row/Col Interface</text>
+<rect x="664.0" y="833.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="664.0" y="832.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="776.0" y="847.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Active-Low Row Scan</text>
+<text x="776.0" y="862.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PB10, PB9, PB6</text>
+<rect x="664.0" y="885.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="664.0" y="884.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="776.0" y="899.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Internal Pull-Up Cols</text>
+<text x="776.0" y="914.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA0, PA1, PA4</text>
+<rect x="664.0" y="937.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="664.0" y="936.0" width="224.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="776.0" y="951.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Row 3 Expansion Line</text>
+<text x="776.0" y="966.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PB5 Driven HIGH</text>
+<rect x="664.0" y="989.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="664.0" y="988.0" width="224.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="776.0" y="1003.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Col 4 Expansion Line</text>
+<text x="776.0" y="1018.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">PB0 Pull-Up Ready</text>
+<text x="666.0" y="1094.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">LED Output Lines</text>
+<rect x="664.0" y="1111.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="664.0" y="1110.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="776.0" y="1125.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">5 Breadboard LEDs</text>
+<text x="776.0" y="1140.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">on GPIOA Outputs</text>
+<rect x="664.0" y="1163.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="664.0" y="1162.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="776.0" y="1177.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">LED 1-3: PA9, PA5,</text>
+<text x="776.0" y="1192.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">PA10 Push-Pull</text>
+<rect x="664.0" y="1215.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="664.0" y="1214.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="776.0" y="1229.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">LED 4-5: PA7, PA6</text>
+<text x="776.0" y="1244.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Push-Pull</text>
+<rect x="664.0" y="1267.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="664.0" y="1266.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="776.0" y="1281.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Current-Limiting</text>
+<text x="776.0" y="1296.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Resistors to GND</text>
+<text x="914.0" y="764.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Key-to-LED Sequences</text>
+<rect x="912.0" y="781.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="912.0" y="780.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1024.0" y="795.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">R1+C1 -&gt; Blink 1 LED</text>
+<text x="1024.0" y="810.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">(PA9)</text>
+<rect x="912.0" y="833.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="912.0" y="832.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1024.0" y="847.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">R1+C2 -&gt; Blink 2 LEDs</text>
+<text x="1024.0" y="862.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">(PA9, PA5)</text>
+<rect x="912.0" y="885.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="912.0" y="884.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1024.0" y="899.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">R1+C3 -&gt; Blink 3 LEDs</text>
+<text x="1024.0" y="914.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">(PA9, PA5, PA10)</text>
+<rect x="912.0" y="937.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="912.0" y="936.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1024.0" y="951.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">R2+C1/C2 -&gt; Blink 4/5</text>
+<text x="1024.0" y="966.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">LEDs (+PA7, +PA6)</text>
+<rect x="912.0" y="989.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="912.0" y="988.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1024.0" y="1003.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">R4+C1 (PB6) -&gt; Clear</text>
+<text x="1024.0" y="1018.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">All 5 LEDs OFF</text>
+<text x="914.0" y="1094.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Host &amp; Power Nets</text>
+<rect x="912.0" y="1111.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="912.0" y="1110.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1024.0" y="1125.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">USB ST-LINK</text>
+<text x="1024.0" y="1140.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Debug &amp; Flash</text>
+<rect x="912.0" y="1163.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="912.0" y="1162.0" width="224.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="1024.0" y="1177.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Nucleo USB Power</text>
+<text x="1024.0" y="1192.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">&amp; GND Rail</text>
+<rect x="912.0" y="1215.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="912.0" y="1214.0" width="224.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1024.0" y="1229.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Breadboard GND</text>
+<text x="1024.0" y="1244.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">LED Return Path</text>
+<rect x="912.0" y="1267.8" width="224.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="912.0" y="1266.0" width="224.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="1024.0" y="1281.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">No External Col</text>
+<text x="1024.0" y="1296.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Pull-Up Resistors</text>
+<text x="1182.0" y="742.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.4" font-weight="700" fill="#475569" style="letter-spacing:0.8px;">REGISTER &amp; TIMING LAYER</text>
+<rect x="1180.0" y="763.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1180.0" y="762.0" width="228.0" height="46.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1294.0" y="779.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">RCC-&gt;AHB1ENR</text>
+<text x="1294.0" y="794.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Clock Gating</text>
+<rect x="1180.0" y="821.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1180.0" y="820.0" width="228.0" height="46.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1294.0" y="837.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIOx-&gt;MODER</text>
+<text x="1294.0" y="852.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Pin Mode Select</text>
+<rect x="1180.0" y="879.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1180.0" y="878.0" width="228.0" height="46.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1294.0" y="895.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIOx-&gt;PUPDR</text>
+<text x="1294.0" y="910.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Internal Pull-Ups</text>
+<rect x="1180.0" y="937.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1180.0" y="936.0" width="228.0" height="46.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1294.0" y="953.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIOA-&gt;IDR</text>
+<text x="1294.0" y="968.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Active-Low Polling</text>
+<rect x="1180.0" y="995.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1180.0" y="994.0" width="228.0" height="46.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1294.0" y="1011.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIOA-&gt;ODR</text>
+<text x="1294.0" y="1026.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">LED Pattern Drive</text>
+<rect x="1180.0" y="1053.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1180.0" y="1052.0" width="228.0" height="46.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1294.0" y="1069.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">GPIOB-&gt;ODR</text>
+<text x="1294.0" y="1084.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Row Scan Drive</text>
+<rect x="1180.0" y="1111.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1180.0" y="1110.0" width="228.0" height="46.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="1294.0" y="1127.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Busy-Wait Debounce</text>
+<text x="1294.0" y="1142.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">300k / 600k Loops</text>
+<rect x="1180.0" y="1169.8" width="228.0" height="46.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1180.0" y="1168.0" width="228.0" height="46.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="1294.0" y="1185.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Row Isolation Fix</text>
+<text x="1294.0" y="1200.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">&amp; TIM Delay</text>
+<rect x="1180" y="1294" width="228" height="84" rx="10" fill="rgba(255,255,255,0.68)" stroke="#94A3B8" stroke-width="1.2"/>
+<text x="1294" y="1318" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#334155">VERIFIED IO &amp; MAPPING</text>
+<text x="1294" y="1340" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#0F172A">13 GPIO Pins</text>
+<text x="1294" y="1360" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#475569">8 MMIO Regs · 6 Key Actions</text>
+<rect x="44" y="1434" width="1392" height="226" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.0"/>
+<text x="72" y="1547" text-anchor="middle" transform="rotate(-90 72 1547)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="4" fill="#64748B">HARDWARE</text>
+<text x="108.0" y="1476.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">Core Board &amp; Components</text>
+<rect x="108.0" y="1495.8" width="210.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="108.0" y="1494.0" width="210.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="213.0" y="1509.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">STM32 Nucleo-F410RB</text>
+<text x="213.0" y="1524.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Development Board</text>
+<rect x="328.0" y="1495.8" width="210.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="328.0" y="1494.0" width="210.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="433.0" y="1509.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">4x4 Matrix Keypad</text>
+<text x="433.0" y="1524.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">(4 Rows x 4 Cols)</text>
+<rect x="108.0" y="1547.8" width="210.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="108.0" y="1546.0" width="210.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="213.0" y="1561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">5x Breadboard LEDs</text>
+<text x="213.0" y="1576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">(PA9..PA6 Driven)</text>
+<rect x="328.0" y="1547.8" width="210.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="328.0" y="1546.0" width="210.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="433.0" y="1561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Current-Limiting</text>
+<text x="433.0" y="1576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Resistors to GND</text>
+<rect x="108.0" y="1599.8" width="210.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="108.0" y="1598.0" width="210.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="213.0" y="1613.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Solderless Breadboard</text>
+<text x="213.0" y="1628.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">&amp; Jumper Wires</text>
+<text x="572.0" y="1476.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">Power &amp; Debug Hardware</text>
+<rect x="572.0" y="1495.8" width="252.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="572.0" y="1494.0" width="252.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="698.0" y="1509.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">On-Board ST-LINK</text>
+<text x="698.0" y="1524.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">(USB Program/Debug)</text>
+<rect x="572.0" y="1547.8" width="252.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="572.0" y="1546.0" width="252.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="698.0" y="1561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">USB Bus Power</text>
+<text x="698.0" y="1576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">(Nucleo Board)</text>
+<rect x="572.0" y="1599.8" width="252.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="572.0" y="1598.0" width="252.0" height="42.0" rx="6" fill="#FCD8BF" stroke="#8D5F43" stroke-width="1.35"/>
+<text x="698.0" y="1613.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Internal MCU Pull-Ups</text>
+<text x="698.0" y="1628.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">(No Ext. Resistors)</text>
+<text x="858.0" y="1476.0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.0" font-weight="700" fill="#0F172A">Prototyping &amp; Hardware Roadmap</text>
+<rect x="858.0" y="1495.8" width="269.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="858.0" y="1494.0" width="269.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="992.5" y="1509.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Breadboard Prototype</text>
+<text x="992.5" y="1524.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Verified (Key 5 Photo)</text>
+<rect x="1139.0" y="1495.8" width="269.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1139.0" y="1494.0" width="269.0" height="42.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1273.5" y="1509.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">5-LED Cumulative</text>
+<text x="1273.5" y="1524.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Visual Feedback</text>
+<rect x="858.0" y="1547.8" width="269.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="858.0" y="1546.0" width="269.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="992.5" y="1561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Wire Col 4 Polling</text>
+<text x="992.5" y="1576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">on PB0 Input</text>
+<rect x="1139.0" y="1547.8" width="269.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1139.0" y="1546.0" width="269.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="1273.5" y="1561.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Activate Row 3 Scan</text>
+<text x="1273.5" y="1576.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">on PB5 Output</text>
+<rect x="858.0" y="1599.8" width="269.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="858.0" y="1598.0" width="269.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="992.5" y="1613.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Full 16-Key Matrix</text>
+<text x="992.5" y="1628.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Hardware Utilization</text>
+<rect x="1139.0" y="1599.8" width="269.0" height="42.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="1139.0" y="1598.0" width="269.0" height="42.0" rx="6" fill="#EEF2F6" stroke="#A3B1BF" stroke-width="1.35"/>
+<text x="1273.5" y="1613.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">Deterministic TIM /</text>
+<text x="1273.5" y="1628.6" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="500" fill="#334155">SysTick Blink Timing</text>
+<rect x="44" y="1684" width="1392" height="146" rx="18" fill="#EFFAF4" stroke="#16A366" stroke-width="3.2"/>
+<text x="72" y="1757" text-anchor="middle" transform="rotate(-90 72 1757)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="3" fill="#0F7B4B">OUTCOMES</text>
+<rect x="108.0" y="1713.8" width="420.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="108.0" y="1712.0" width="420.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="318.0" y="1733.4" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.0" font-weight="600" fill="#1F2937">Zero-HAL bare-metal STM32F410RB GPIO register mastery</text>
+<rect x="546.0" y="1713.8" width="420.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="546.0" y="1712.0" width="420.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="756.0" y="1732.8" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.1" font-weight="600" fill="#1F2937">Reliable active-low matrix keypad scanning with internal pull-ups</text>
+<rect x="984.0" y="1713.8" width="420.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="984.0" y="1712.0" width="420.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1194.0" y="1732.9" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.3" font-weight="600" fill="#1F2937">Progressive 1-to-5 LED blink sequences plus all-LEDs-off control</text>
+<rect x="108.0" y="1765.8" width="420.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="108.0" y="1764.0" width="420.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="318.0" y="1785.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#1F2937">Clean memory-mapped pointer abstraction in single-file main.c</text>
+<rect x="546.0" y="1765.8" width="420.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="546.0" y="1764.0" width="420.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="756.0" y="1785.2" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.4" font-weight="600" fill="#1F2937">Verified breadboard prototype on Nucleo-F410RB via ST-LINK</text>
+<rect x="984.0" y="1765.8" width="420.0" height="38.0" rx="6" fill="rgba(15,23,42,0.08)"/>
+<rect x="984.0" y="1764.0" width="420.0" height="38.0" rx="6" fill="#FFE863" stroke="#8E7A00" stroke-width="1.35"/>
+<text x="1194.0" y="1785.1" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.0" font-weight="600" fill="#1F2937">Clear roadmap to row isolation, 16-key decoding &amp; TIM delays</text>
+<text x="46" y="1862" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Source: github.com/OceanBhatnagar/Keypad-Controlled-LED-Blink-System-using-STM32</text>
+<text x="46" y="1884" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" fill="#475569">Creator: Ocean Bhatnagar · Platform: STM32 Nucleo-F410RB (Bare-Metal C)</text>
+<text x="1434" y="1862" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">MIT License · © 2026 Ocean Bhatnagar</text>
+<text x="1434" y="1884" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" fill="#64748B">Generated from verified repository source &amp; docs</text>
+</svg>
